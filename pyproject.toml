@@ -1,0 +1,17 @@
+[project]
+name = "instagram-mcp-server"
+version = "0.1.0"
+description = "MCP server for managing Instagram profiles with Apify"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=0.1.0",
+    "apify-client>=1.8.0",
+]
+
+[project.scripts]
+apify-mcp = "main:mcp"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
